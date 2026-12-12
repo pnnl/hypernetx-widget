@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "rimraf": "^2.6.1",
-    "webpack": "^3.5.5"
+    "webpack": "^5.113.0"
   },
   "dependencies": {
     "@jupyter-widgets/base": "^1.1 || ^2 || ^3",
